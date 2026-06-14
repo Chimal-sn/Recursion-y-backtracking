@@ -9,11 +9,10 @@ function encontrarRegalo(regalos, regaloBuscar, index = 0){
     }
 
     return encontrarRegalo(regalos, regaloBuscar, index + 1);
-
 }
 
 
-const regalos = ['bicicleta', 'telefono', 'computadora', 'juguete', 'libro'];
+const regalos = ['bicicleta', 'telefono', 'computadora', 'balon', 'libro', 'mouse', 'teclado'];
 
 console.log(encontrarRegalo(regalos, 'computadora'));
 console.log(encontrarRegalo(regalos, 'libro'));
